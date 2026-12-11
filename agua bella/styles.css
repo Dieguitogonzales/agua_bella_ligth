@@ -1,5 +1,8 @@
 @charset "UTF-8";
+.body{
+  background-color: green;
 
+}
 :root {
   color-scheme: light;
   --navy: #103750;
