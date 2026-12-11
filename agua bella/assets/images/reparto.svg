@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#c5eaf0"/>
+      <stop offset="1" stop-color="#eef9fa"/>
+    </linearGradient>
+    <linearGradient id="van" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#c7e8ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <circle cx="492" cy="71" r="42" fill="#fff" opacity=".46"/>
+  <path d="M0 266c71-29 135-25 201 3 76 33 144 25 214-5 68-29 125-27 185 0v136H0V266Z" fill="#a5d9de" opacity=".53"/>
+  <path d="M0 314h600v86H0z" fill="#c6e8e9"/>
+  <path d="M0 348h600" stroke="#fff" stroke-dasharray="14 14" stroke-opacity=".8" stroke-width="4"/>
+  <path d="M91 240V150h92v90m-73 0v-62h52v62m-71-78 46-38 46 38" fill="#f6fcfd" stroke="#78b8c5" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M360 191c0-10 8-18 18-18h102c13 0 26 6 35 16l29 31h18c10 0 18 8 18 18v41H360v-88Z" fill="url(#van)" stroke="#4498aa" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M485 181c8 2 15 6 21 13l26 28h-47v-41Z" fill="#90ceda" stroke="#4498aa" stroke-width="3"/>
+  <path d="M381 188h76v39h-76z" fill="#167e9d"/>
+  <path d="M412 194c-4 6-9 12-9 18a9 9 0 0 0 18 0c0-6-5-12-9-18Z" fill="#b8eef0"/>
+  <text x="421" y="242" fill="#12536c" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing=".8" text-anchor="middle">AGUA BELLA LIGHT</text>
+  <circle cx="411" cy="280" r="22" fill="#174c62"/>
+  <circle cx="411" cy="280" r="10" fill="#d9f0f2"/>
+  <circle cx="532" cy="280" r="22" fill="#174c62"/>
+  <circle cx="532" cy="280" r="10" fill="#d9f0f2"/>
+  <path d="M208 229c0-8 6-14 14-14h44c8 0 14 6 14 14v64h-72v-64Z" fill="#83d0df" stroke="#fff" stroke-width="3"/>
+  <path d="M222 213v-17h39v17" fill="#1388a4"/>
+  <path d="M208 248h72v24h-72z" fill="#146e8a"/>
+  <path d="M0 306c140-12 250-4 359 4 101 7 162 0 241-8" fill="none" stroke="#8ac4cc" stroke-width="3"/>
+</svg>

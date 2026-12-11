@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500">
+  <defs>
+    <linearGradient id="body" x1="0" x2="1" y1=".2" y2=".8">
+      <stop offset="0" stop-color="#b6e6ef" stop-opacity=".88"/>
+      <stop offset=".18" stop-color="#f8ffff" stop-opacity=".96"/>
+      <stop offset=".46" stop-color="#a8dce8" stop-opacity=".8"/>
+      <stop offset=".72" stop-color="#effcff" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#82c7d8" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#78d3e2"/>
+      <stop offset="1" stop-color="#188bb2"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b749b"/>
+      <stop offset="1" stop-color="#12506f"/>
+    </linearGradient>
+    <clipPath id="jug">
+      <path d="M137 99c0-15 10-28 25-32V46h36v22c17 3 28 17 28 34v18c0 12 7 23 16 32 19 18 31 42 31 69v174c0 28-22 50-50 50H116c-28 0-50-22-50-50V221c0-27 12-51 31-69 9-9 16-20 16-32V99c0-19 9-34 24-40Z"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="180" cy="455" rx="113" ry="15" fill="#2c8198" opacity=".12"/>
+  <path d="M144 32h72v21c0 8-6 14-14 14h-44c-8 0-14-6-14-14V32Z" fill="#0d7596"/>
+  <path d="M142 31h76v14h-76z" rx="4" fill="#1193ad"/>
+  <path d="M137 99c0-15 10-28 25-32V46h36v22c17 3 28 17 28 34v18c0 12 7 23 16 32 19 18 31 42 31 69v174c0 28-22 50-50 50H116c-28 0-50-22-50-50V221c0-27 12-51 31-69 9-9 16-20 16-32V99c0-19 9-34 24-40Z" fill="url(#body)" stroke="#81c4d2" stroke-width="3"/>
+  <g clip-path="url(#jug)">
+    <path d="M57 276c34-12 69-2 103 8 44 14 84 7 128-7v174H57V276Z" fill="url(#water)" opacity=".55"/>
+    <path d="M57 278c38-12 72-1 105 8 43 12 81 7 126-8" fill="none" stroke="#ecffff" stroke-opacity=".85" stroke-width="4"/>
+    <path d="M84 172c13-23 32-32 31-59V94c0-18 9-31 23-38m-32 152v195c0 19 9 32 26 40" fill="none" stroke="#fff" stroke-linecap="round" stroke-opacity=".72" stroke-width="8"/>
+    <path d="M256 196c16 18 24 35 24 59v160c0 18-11 30-28 34" fill="none" stroke="#559fb2" stroke-linecap="round" stroke-opacity=".35" stroke-width="5"/>
+  </g>
+  <path d="M94 221c0-15 12-27 27-27h118c15 0 27 12 27 27v112c0 15-12 27-27 27H121c-15 0-27-12-27-27V221Z" fill="url(#label)" stroke="#fff" stroke-opacity=".9" stroke-width="3"/>
+  <path d="M178 244c-5 8-13 16-13 24a13 13 0 0 0 26 0c0-8-8-16-13-24Z" fill="#b3eef1"/>
+  <path d="M169 269a7 7 0 0 0 7 7" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2"/>
+  <text x="180" y="296" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.4" text-anchor="middle">AGUA BELLA</text>
+  <text x="180" y="312" fill="#b7e9ef" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="4" text-anchor="middle">LIGHT</text>
+  <path d="M140 321h80" stroke="#fff" stroke-opacity=".48" stroke-width="1"/>
+  <text x="180" y="337" fill="#d9f7f8" font-family="Arial,sans-serif" font-size="8" letter-spacing="2" text-anchor="middle">AGUA PARA TU DÍA</text>
+  <path d="M152 83h56" stroke="#fff" stroke-linecap="round" stroke-opacity=".52" stroke-width="3"/>
+</svg>
