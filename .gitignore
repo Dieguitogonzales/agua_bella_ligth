@@ -1,0 +1,28 @@
+# Dependencias (el sitio no las usa; evita ruido futuro)
+node_modules/
+
+# Vercel CLI
+.vercel/
+
+# Entornos y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Temporales de verificación (capturas Gate C)
+.verificacion/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/

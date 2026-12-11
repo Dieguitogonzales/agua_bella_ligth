@@ -7,6 +7,7 @@
   --blue-dark: #056b91;
   --sky: #e6f6fb;
   --ice: #f4fbff;
+  --page: #eaf7ff;
   --aqua: #c6f2f2;
   --ink: #14364b;
   --muted: #678194;
@@ -17,7 +18,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 88px; }
-body { margin: 0; color: var(--ink); background: var(--white); font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; -webkit-font-smoothing: antialiased; }
+body { margin: 0; color: var(--ink); background: var(--page); font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; -webkit-font-smoothing: antialiased; }
 body, button, a { -webkit-tap-highlight-color: transparent; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
@@ -80,7 +81,7 @@ h1, h2, h3, p, figure { margin-top: 0; }
 .bottom-line { width: 42px; height: 1px; background: #b6dce4; }
 .hero-bottom a span { margin-left: 6px; color: var(--blue); }
 
-.quick-points { border-bottom: 1px solid var(--line); background: var(--white); }
+.quick-points { border-bottom: 1px solid var(--line); background: var(--page); }
 .points-grid { min-height: 105px; display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; }
 .point { display: flex; align-items: center; gap: 13px; min-height: 46px; padding: 0 24px; border-right: 1px solid var(--line); }
 .point:first-child { padding-left: 0; }
